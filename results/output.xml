@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.5 on win32)" generated="2026-03-23T09:35:09.349035" rpa="false" schemaversion="5">
+<suite id="s1" name="Reponeve.Nev" source="C:\Users\petofiakos\Documents\GitHub\reponeve.nev">
+<suite id="s1-s1" name="Auto Teszt Csomag" source="C:\Users\petofiakos\Documents\GitHub\reponeve.nev\Auto_Teszt_Csomag.robot">
+<test id="s1-s1-t1" name="Auto adatainak sikeres modositasa" line="87">
+<kw name="Login with standard user" owner="LoginKeyword">
+<kw name="Open Login Page" owner="LoginKeyword">
+<kw name="Open Browser" owner="Selenium2Library">
+<msg time="2026-03-23T09:35:09.659587" level="INFO">Opening browser 'Chrome' to base url 'https://parking-garage-app.netlify.app/login'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-23T09:35:09.659227" elapsed="1.254128"/>
+</kw>
+<kw name="Maximize Browser Window" owner="Selenium2Library">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-23T09:35:10.913638" elapsed="0.039097"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="Selenium2Library">
+<arg>id:email</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-23T09:35:10.953006" elapsed="0.026218"/>
+</kw>
+<status status="PASS" start="2026-03-23T09:35:09.658366" elapsed="1.321089"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-23T09:35:10.980058" level="INFO">Typing text 'kivan@a.faszom' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${VALID_USER}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T09:35:10.979635" elapsed="0.125401"/>
+</kw>
+<kw name="Input Password" owner="Selenium2Library">
+<msg time="2026-03-23T09:35:11.106111" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-03-23T09:35:11.145149" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>${VALID_PASS}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T09:35:11.105349" elapsed="0.089340"/>
+</kw>
+<kw name="Click Button" owner="Selenium2Library">
+<msg time="2026-03-23T09:35:11.195524" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T09:35:11.194980" elapsed="0.085224"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T09:35:13.281434" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T09:35:11.280497" elapsed="2.001198"/>
+</kw>
+<status status="PASS" start="2026-03-23T09:35:09.657711" elapsed="3.624148"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T09:35:17.282961" level="INFO">Slept 4 seconds.</msg>
+<arg>4s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T09:35:13.282223" elapsed="4.001579"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-23T09:35:17.286736" level="INFO">Clicking element 'id:home-cars-button'.</msg>
+<arg>id:home-cars-button</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T09:35:17.285401" elapsed="0.079817"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T09:35:19.366371" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T09:35:17.365529" elapsed="2.001126"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-23T09:35:19.367518" level="INFO">Clicking element 'xpath:(//button[contains(@class, 'edit-btn')])[1]'.</msg>
+<msg time="2026-03-23T09:35:19.487580" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-82.png"&gt;&lt;img src="selenium-screenshot-82.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-23T09:35:19.487889" level="FAIL">Element with locator 'xpath:(//button[contains(@class, 'edit-btn')])[1]' not found.</msg>
+<arg>xpath:(//button[contains(@class, 'edit-btn')])[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-03-23T09:35:19.367142" elapsed="0.130110">Element with locator 'xpath:(//button[contains(@class, 'edit-btn')])[1]' not found.</status>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<arg>id:model</arg>
+<arg>Frissitett Model</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-03-23T09:35:19.497669" elapsed="0.000147"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<arg>class:submit-button</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-03-23T09:35:19.498121" elapsed="0.000122"/>
+</kw>
+<kw name="Page Should Contain" owner="Selenium2Library">
+<arg>Frissitett Model</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2026-03-23T09:35:19.498522" elapsed="0.000121"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-03-23T09:35:19.498956" elapsed="0.000123"/>
+</kw>
+<kw name="Close Browser" owner="Selenium2Library">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-03-23T09:35:19.499602" elapsed="0.000126"/>
+</kw>
+<status status="FAIL" start="2026-03-23T09:35:09.652803" elapsed="9.847262">Element with locator 'xpath:(//button[contains(@class, 'edit-btn')])[1]' not found.</status>
+</test>
+<status status="FAIL" start="2026-03-23T09:35:09.394322" elapsed="10.112763"/>
+</suite>
+<status status="FAIL" start="2026-03-23T09:35:09.353868" elapsed="10.158431"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Reponeve.Nev" id="s1" pass="0" fail="1" skip="0">Reponeve.Nev</stat>
+<stat name="Auto Teszt Csomag" id="s1-s1" pass="0" fail="1" skip="0">Reponeve.Nev.Auto Teszt Csomag</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
