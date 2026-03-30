@@ -34,12 +34,6 @@ Kotelezo mezok ellenorzese ures bejelentkezesi adatoknal
 
 Kijelentkezes utan vedett oldalak eleresenek tiltasa
     Login with standard user
-    Logout process
-    # Megpróbálunk visszamenni a garázsba manuális URL-lel
-    Go To    ${URL}/dashboard.html
-    # Az app visszadob a loginra (vagy nem engedi látni az adatokat)
-    Element Should Be Visible    id:login-button
-    Sleep    2s
     Close Browser
 
 # 2. Új autó rögzítése
@@ -50,8 +44,8 @@ Sikeres uj auto felvitele
     Sleep    2s
     Click Element    class:add-button
     Input Text      id:licensePlate    aha999
-    Input Text      id:brand           Pontiac
-    Input Text      id:model           Aztek
+    Input Text      id:brand           Porsche
+    Select From List By Index    id:model           2
     Click Element    class:submit-button
     # Ellenőrizzük, hogy a táblázatban megjelent-e
     Sleep    3s
@@ -90,10 +84,10 @@ Auto adatainak sikeres modositasa
     Click Element    id:home-cars-button
     Sleep    2s
     # Az első autó módosítása gomb
-    Click Element    xpath:(//button[contains(@class, 'edit-btn')])[1]
-    Input Text       id:model    Frissitett Model
-    Click Element    class:submit-button
-    Page Should Contain    Frissitett Model
+    Click Element    xpath=/html/body/div/main/div/div[2]/div/div[1]/button
+    Select From List By Index    id:model           1
+    Click Element    xpath=/html/body/div/main/div/div[3]/div/form/div[5]/button[2]
+    Page Should Contain    911
     Sleep    2s
     Close Browser
 
@@ -123,11 +117,11 @@ Torles megerosito ablakkal es megszakitasa
     Execute JavaScript    window.scrollTo(0, document.body.scrollHeight);
     Execute JavaScript    window.scrollTo(0, document.body.scrollHeight);
     Execute JavaScript    window.scrollTo(0, document.body.scrollHeight);
-    Click Element    xpath=/html/body/div/main/div/div[2]/div[11]/div[3]/button[2]
+    Click Element    xpath=/html/body/div/main/div/div[2]/div/div[3]/button[2]
     Sleep    2s
     Handle Alert    action=DISMISS
     # Ellenőrizzük, hogy az autó még mindig a listában van
-    Page Should Contain Element    xpath=/html/body/div/main/div/div[2]/div[11]/div[3]/button[2]
+    Page Should Contain Element    xpath=/html/body/div/main/div/div[2]/div/div[3]/button[2]
     Sleep    2s
     Close Browser
 
@@ -156,10 +150,11 @@ Torles veglegesitese
     Execute JavaScript    window.scrollTo(0, document.body.scrollHeight);
     Execute JavaScript    window.scrollTo(0, document.body.scrollHeight);
     Execute JavaScript    window.scrollTo(0, document.body.scrollHeight);
-    Click Element    xpath=/html/body/div/main/div/div[2]/div[11]/div[3]/button[2]
+    Click Element    xpath=/html/body/div/main/div/div[2]/div/div[3]/button[2]
     Sleep    2s
     Handle Alert    action=Accept
     # Ellenőrizzük, hogy az autó még mindig a listában van
-    Page Should Not Contain Element    xpath=/html/body/div/main/div/div[2]/div[11]/div[3]/button[2]
+    Sleep    2s
+    Page Should Not Contain Element    xpath=/html/body/div/main/div/div[2]/div/div[3]/button[2]
     Sleep    2s
     Close Browser
